@@ -1,0 +1,33 @@
+---
+import BaseLayout from "../layouts/BaseLayout.astro";
+---
+
+<BaseLayout>
+    <section class="mx-auto max-w-4xl px-6 py-16 md:py-24">
+        <div class="darkmode mx-auto max-w-2xl rounded-3xl px-6 py-12 text-center md:px-12 md:py-16">
+            <div class="mx-auto mb-6 flex h-16 w-16 items-center justify-center rounded-full bg-pink-100 text-pink-600 dark:bg-purple-800 dark:text-pink-300">
+                <svg
+                    xmlns="http://www.w3.org/2000/svg"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2"
+                    class="h-8 w-8"
+                    aria-hidden="true"
+                >
+                    <path stroke-linecap="round" stroke-linejoin="round" d="m5 12 4 4L19 6" />
+                </svg>
+            </div>
+            <p class="accent">Message received</p>
+            <h1 class="mt-2 text-3xl font-extrabold text-purple-900 dark:text-white md:text-4xl">
+                Thank you!
+            </h1>
+            <p class="mx-auto mt-4 max-w-lg leading-7 text-purple-800 dark:text-purple-100">
+                Your message was sent successfully. I’ll get back to you as soon as I can.
+            </p>
+            <a href="/" class="btn-primary mt-8">
+                Back to home <span class="ml-2" aria-hidden="true">→</span>
+            </a>
+        </div>
+    </section>
+</BaseLayout>

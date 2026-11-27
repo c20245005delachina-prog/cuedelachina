@@ -288,13 +288,47 @@ button {
     width: 100%;
     border: 1px solid #d8b4fe;
     border-radius: 0.75rem;
-    padding: 0.75rem;
+    background-color: #faf5ff;
+    color: #3b0764;
+    padding: 0.875rem 1rem;
+    font: inherit;
     outline: none;
+    transition:
+        border-color 0.2s ease,
+        box-shadow 0.2s ease,
+        background-color 0.2s ease;
 }
 
-.field:focus {
+.field::placeholder {
+    color: #9b7bb8;
+}
+
+.field:hover {
+    border-color: #c084fc;
+}
+
+.field:focus-visible {
     border-color: #ec4899;
     box-shadow: 0 0 0 2px rgba(236, 72, 153, 0.2);
+}
+
+.dark .field {
+    border-color: #7e22ce;
+    background-color: #2e1065;
+    color: white;
+}
+
+.dark .field::placeholder {
+    color: #d8b4fe;
+}
+
+.dark .field:hover {
+    border-color: #c084fc;
+}
+
+textarea.field {
+    min-height: 8rem;
+    resize: vertical;
 }
 
 
