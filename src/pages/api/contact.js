@@ -1,6 +1,7 @@
 import { Resend } from "resend";
+import { RESEND_API_KEY, CONTACT_TO_EMAIL } from "astro:env/server";
 
-export const prefender = false;
+export const prerender = false;
 
 export async function POST({ request, redirect }) {
     const formData = await request.formData();
